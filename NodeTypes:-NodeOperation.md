@@ -46,6 +46,6 @@ node = NodeOperation(canvas, text="Function", inputs=2, command=func)
 - **.configure(args...)**: change some attributes of the node.
 
   configure socket color individually like this: `node.configure(socket_color_1="red")`
-- **.destroy()**: deletes the node from the canvas
-- **.exists()**: check if node exist in the canvas
+- **.destroy()**: deletes the node from the canvas.
+- **.exists()**: check if node exist in the canvas.
 
