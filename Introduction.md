@@ -15,4 +15,4 @@ Internal components of TkNodeSystem are:
 ### Important Note
 This node system is not like the **Blender** node system, but similar to the node system of **Davinci Resolve (fusion) or Natron**.
 
-We cannot place any widget inside the nodes which limits that functionality, this is because other widgets are always on top of other canvas objects. The problem was also asked [here](https://stackoverflow.com/questions/76216894/how-to-put-a-tkinter-canvas-item-in-top-of-other-tkinter-widgets), but there is no solution to it.
+We cannot place any widget inside the nodes which limits that functionality, this is because other widgets are always on top of canvas objects. The problem was also asked [here](https://stackoverflow.com/questions/76216894/how-to-put-a-tkinter-canvas-item-in-top-of-other-tkinter-widgets), but there is no solution to it.
