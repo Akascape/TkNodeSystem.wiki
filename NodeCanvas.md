@@ -4,7 +4,7 @@ This is the parent widget where all nodes will be drawn. The wires/lines are pla
 ### Features
 - We can add our own grid images in the canvas. (Make sure the image size is big enough)
 
-  Default grids are: ["lines", "dots", None]
+  Default grids are: `["lines", "dots", None]`
 - It has drag and zoom ability, every canvas object is moved except the grid image.
 - It can save or load node trees.
 
