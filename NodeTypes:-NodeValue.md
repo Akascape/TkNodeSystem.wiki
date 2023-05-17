@@ -34,5 +34,6 @@ node = NodeValue(canvas, value=1, text="Value 1")
 
 ### Methods 
 - **.configure(args...)**: change some attributes of the node.
-- **.destroy()**: deletes the node from the canvas
-- **.exists()**: check if node exist in the canvas
+- **.destroy()**: deletes the node from the canvas.
+- **.exists()**: check if node exist in the canvas.
+- **.get()**: get the current output value.
