@@ -12,6 +12,8 @@ Internal components of TkNodeSystem are:
 - **node wires:** the lines are created when output is connected to some input
 - **node menu:** a separate widget for searching and spawning new nodes
 
+**The flow is always from `output-->input(s)`**
+
 ### Important Note
 This node system is not like the **Blender** node system, but similar to the node system of **Davinci Resolve (fusion) or Natron**.
 
