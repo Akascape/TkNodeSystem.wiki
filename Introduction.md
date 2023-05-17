@@ -6,8 +6,8 @@ Note that the node components are not separate widgets like customtkinter. The w
 
 Internal components of TkNodeSystem are: 
 - **node canvas:** containing the grid image and other bindings
-- **node frame:** containing a round rectangle and a text
-- **node sockets:** containing a circle which acts a connector, attached to the node frame
+- **node frame:** containing round rectangle and text
+- **node sockets:** containing circle which acts as connector, attached to the node frame
 - **node wires:** the lines are created when output is connected to some input
 - **node menu:** a separate widget for searching and spawning new nodes
 
