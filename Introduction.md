@@ -1,6 +1,8 @@
 ## What is TkNodeSystem?
-**TkNodeSystem** can be used to implement flow based operations in your application.
-It can be implemented with **tkinter or customtkinter** easily as it is created with tkinter canvas.
+
+**TkNodeSystem** is a nodal-interface, basically a [DAG](https://en.wikipedia.org/wiki/Directed_acyclic_graph) where each node performs an operation on it's input connections, and outputs something (which you can connect to another node)  
+
+It can be used to implement flow-based operations in your application. It can be used with **tkinter or customtkinter** easily as it is created with tkinter canvas.
 
 Note that the node components are not separate widgets like customtkinter. The whole canvas is one parent widget and other components are drawn inside that canvas.
 
