@@ -1,4 +1,4 @@
-# NodeCompile
+# Node Compile
 This node can be considered as the output node. It can be used to pass the final command from the previous operations.
 
 This node calls the command whenever the previous output is changed.
