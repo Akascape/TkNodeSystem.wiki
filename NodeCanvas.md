@@ -22,7 +22,7 @@ canvas.pack()
 | Parameter | Description |
 |-----------| ------------|
 | **master** | parent widget to which the canvas will be attached |
-| bg | specify the bg color of canvas |
+| bg | specify the bg color of canvas (it is not visible if grid_image have no transparency) |
 | width | width of the canvas |
 | height | height of the canvas |
 | **grid_image** | paste the grid image to the canvas, _default grid name: "lines"_ |
