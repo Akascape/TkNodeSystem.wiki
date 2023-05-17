@@ -10,7 +10,7 @@ Internal components of TkNodeSystem are:
 - **node frame:** containing a round rectangle and a text
 - **node sockets:** containing a circle which acts a connector, attached to the node frame
 - **node wires:** the lines are created when output is connected to some input
-- **node menu:** a separate widget for spawning new nodes
+- **node menu:** a separate widget for searching and spawning new nodes
 
 ### Important Note
 This node system is not like the **Blender** node system, but similar to the node system of **Davinci Resolve (fusion) or Natron**.
