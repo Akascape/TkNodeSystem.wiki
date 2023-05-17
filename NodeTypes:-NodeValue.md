@@ -17,12 +17,14 @@ node = NodeValue(canvas, value=1, text="Value 1")
 | fg_color | foreground color of the node |
 | text | change the text of the node |
 | text_color | change the text color |
+| font | change the font of text |
 | highlightcolor | hover color of the node |
 | border_width | adds an additional border to the nodes |
 | border_color | border color of the node if border_width>0 |
 | hover | disable/enable the hover effect |
 | socket_color | change the color of the sockets |
 | socket_hover_color | change the hover color of the sockets |
+| socket_hover | enable/disable the socket hover |
 | socket_radius | change the size of the sockets |
 | corner_radius | change the roundness of the node frame |
 | side | change the side of the socket (left or right) |
