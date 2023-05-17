@@ -13,7 +13,7 @@ node = NodeValue(canvas, value=1, text="Value 1")
 | **canvas** | parent canvas where the node will be spawn |
 | height | height of the node |
 | width | width of the node |
-| value | variable which contains the value |
+| **value** | variable which contains the value |
 | fg_color | foreground color of the node |
 | text | change the text of the node |
 | text_color | change the text color |
