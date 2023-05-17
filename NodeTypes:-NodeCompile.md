@@ -3,6 +3,8 @@ This node can be considered as the output node. It can be used to pass the final
 
 This node calls the command whenever the previous output is changed.
 
+![node_types](https://github.com/Akascape/TkNodeSystem/assets/89206401/cccf82dd-8207-4894-9e9e-ef240e511d85)
+
 ### Usage
 ```python
 node = NodeCompile(canvas, text="Output", show_value=True)
