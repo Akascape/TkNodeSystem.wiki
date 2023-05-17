@@ -6,12 +6,12 @@ This is a **built-in menu widget** that can be used to store the node types and 
 
 This is a modified class of this [CTkScrollableDropdown](https://github.com/Akascape/CTkScrollableDropdown) widget. _Use this widget like tkinter menu widget._
 
-## Featues
+### Features
 - Spawns when `double right clicked` on the canvas
 - Spawns when `<space-bar>` is pressed
 - Has a **node search** feature
 
-## Usage
+### Usage
 ```python
 def add_value_node():
     NodeValue(canvas, value=1)
@@ -23,7 +23,7 @@ menu.add_node(label="Value", command=add_value_node)
 menu.add_node(label="Compile", command=lambda: NodeCompile(canvas))
 ...
 
-## Arguments
+### Arguments
 | Parameter | Description |
 |-----------| ------------|
 | **attach** | parent widget to which the menu will be attached |
@@ -44,7 +44,7 @@ menu.add_node(label="Compile", command=lambda: NodeCompile(canvas))
 
 Note: menu colors are selected based on the customtkinter theme _(default: Dark)_.
 
-## Methods
+### Methods
 - **.add_node(label="node_name", command=spawn_node, *other_ctkbutton_args)**: main command for adding the node to menu contents.
 - **.popup**: popup the menu manually.
 - **.withdraw**: hides the popup.
