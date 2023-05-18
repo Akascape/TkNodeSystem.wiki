@@ -1,6 +1,6 @@
-# Node Operation
+# Operation Node
 
-Node Operation is a node which processes inputs through a command and return a new output. It has:
+Node Operation is a node which processes inputs through a command/function and return a new output. It has:
 
 - Multiple inputs (upto 5)
 - Multisided sockets
