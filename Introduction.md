@@ -13,8 +13,24 @@ Internal components of TkNodeSystem are:
 - **node wires:** the lines are created when output is connected to some input
 - **node menu:** a separate widget for searching and spawning new nodes
 
+Final components of TkNodeSystem:
+- **NodeCanvas**
+- **NodeValue**
+- **NodeOperation**
+- **NodeCompile**
+- **NodeMenu**
+
 **The flow is always from `output-->input(s)`**
 
+### Importing
+These is the preferred way of importing the package:
+```python
+from tknodesystem import *
+```
+or 
+```python
+from tknodesystem import NodeCanvas, NodeValue, NodeOperation, NodeCompile, NodeMenu
+```
 ### Important Note
 This node system is not like the **Blender** node system, but similar to the node system of **Davinci Resolve (fusion), Natron or Nuke**.
 
