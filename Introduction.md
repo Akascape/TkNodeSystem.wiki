@@ -20,7 +20,7 @@ Final components of TkNodeSystem:
 - **NodeCompile**
 - **NodeMenu**
 
-**The flow is always from `output-->input(s)`**
+**The flow is always from `output_socket-->input_socket(s)`**
 
 ### Importing
 These is the preferred way of importing the package:
