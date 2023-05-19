@@ -23,7 +23,7 @@ Final components of TkNodeSystem:
 **The flow is always from `output_socket-->input_socket(s)`**
 
 ### Importing
-These is the preferred way of importing the package:
+This is the preferred way of importing the package:
 ```python
 from tknodesystem import *
 ```
