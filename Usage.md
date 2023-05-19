@@ -20,7 +20,7 @@ canvas = NodeCanvas(root)
 canvas.pack(fill="both", expand=True)
 
 # Place some default nodes in the canvas
-NodeValue(canvas, x=0, y=10)
+NodeValue(canvas, x=0, y=10) # x and y are not necessary arguments
 NodeOperation(canvas, x=150, y=1)
 NodeCompile(canvas, x=300, y=10)
 
