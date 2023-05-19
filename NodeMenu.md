@@ -46,7 +46,7 @@ menu.add_node(label="Compile", command=lambda: NodeCompile(canvas))
 Note: menu colors are selected based on the customtkinter theme _(default: Dark)_.
 
 ### Methods
-- **.add_node(label="node_name", command=spawn_node, *other_ctkbutton_args)**: main command for adding the node to menu contents.
+- **.add_node(label="node_name", command=add_node_func, *other_ctkbutton_args)**: this is the main command for adding the node to the menu contents.
 - **.popup**: popup the menu manually.
 - **.withdraw**: hides the popup.
 - **.destroy_popup**: destroy the menu from popup.
