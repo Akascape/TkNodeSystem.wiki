@@ -4,7 +4,7 @@ This is a **built-in menu widget** that can be used to store the node names and 
 
 ![node_menu](https://github.com/Akascape/TkNodeSystem/assets/89206401/0ba5ba42-4787-4b94-8b40-682084df2e80)
 
-This is a modified class of this [CTkScrollableDropdown](https://github.com/Akascape/CTkScrollableDropdown) widget. _This is similar to the tkinter menu widget._
+_This is a modified class of this [CTkScrollableDropdown](https://github.com/Akascape/CTkScrollableDropdown) widget which is similar to the tkinter menu widget._
 
 ### Features
 - Spawns when `double right clicked` on the canvas
