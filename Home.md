@@ -8,7 +8,7 @@
   * [**NodeOperation**](https://github.com/Akascape/TkNodeSystem/wiki/NodeTypes:-NodeOperation)
   * [**NodeCompile**](https://github.com/Akascape/TkNodeSystem/wiki/NodeTypes:-NodeCompile)
 - [**NodeMenu**](https://github.com/Akascape/TkNodeSystem/wiki/NodeMenu)
-- [**How to Use**](https://github.com/Akascape/TkNodeSystem/wiki/Usage)
+- [**Usage**](https://github.com/Akascape/TkNodeSystem/wiki/Usage)
 - [**Miscellaneous**](https://github.com/Akascape/TkNodeSystem/wiki/Other-Details)
 
 `Author: Akash Bora`
