@@ -1,6 +1,6 @@
 **Welcome to the TkNodeSystem wiki!**
 
-### Contents
+### Table of Contents
 - [**Introduction**](https://github.com/Akascape/TkNodeSystem/wiki/Introduction)
 - [**NodeCanvas**](https://github.com/Akascape/TkNodeSystem/wiki/NodeCanvas)
 - **NodeTypes**
