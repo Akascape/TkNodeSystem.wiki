@@ -1,6 +1,6 @@
 # Value Node
 
-Node Value is a node which contains a variable as the value, it has one output socket which can connect to multiple inputs of other nodes.
+Node Value is a node which contains a variable as the value on it, it has one output socket which can connect to multiple inputs of other nodes.
 
 ### Usage
 ```python
