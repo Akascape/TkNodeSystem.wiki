@@ -32,3 +32,5 @@ menu.add_node(label="NodeCompile", command=lambda: NodeCompile(canvas))
 
 root.mainloop()
 ```
+
+Other examples are given the [`examples`](https://github.com/Akascape/TkNodeSystem/tree/main/examples) folder of the repository.
