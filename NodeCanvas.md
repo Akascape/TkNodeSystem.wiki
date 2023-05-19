@@ -37,4 +37,4 @@ canvas.pack()
 - **.configure(args...)**: change some attributes for the canvas like wire_colors, bg, grid_image etc.
 - **.save(filename)**: save the node tree to a file. `Eg: canvas.save("canvas.json")`
 - **.load(filename)**: load the node tree back to the canvas. `Eg: canvas.load("canvas.json")`
-- **.clear()**: deletes all the nodes from the canvas
+- **.clear()**: delete all the nodes from the canvas
