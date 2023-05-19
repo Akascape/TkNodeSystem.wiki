@@ -15,13 +15,14 @@ This is a modified class of this [CTkScrollableDropdown](https://github.com/Akas
 ```python
 def add_value_node():
     NodeValue(canvas, value=1)
-```
+
 canvas = NodeCanvas(root)
 menu = NodeMenu(canvas)
 
 menu.add_node(label="Value", command=add_value_node)
 menu.add_node(label="Compile", command=lambda: NodeCompile(canvas))
 ...
+```
 
 ### Arguments
 | Parameter | Description |
