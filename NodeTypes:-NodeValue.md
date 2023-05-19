@@ -33,7 +33,7 @@ node = NodeValue(canvas, value=1, text="Value 1")
 | click_command | add a command when the node is clicked |
 
 ### Methods 
-- **.configure(args...)**: change some attributes of the node.
+- **.configure(args...)**: change some attributes of the node including the value.
 - **.destroy()**: deletes the node from the canvas.
 - **.exists()**: check if node exist in the canvas.
 - **.get()**: get the current output value.
