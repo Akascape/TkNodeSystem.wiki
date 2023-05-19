@@ -4,7 +4,7 @@
 - add the NodeMenu,
 - store the node types in the menu (using `.add_node`),
 - write commands/functions and values for the node types,
-- spawn the nodes through the node menu and play.
+- run the script, spawn the nodes through the node menu and play.
 
 _You can also place nodes in the canvas by default._
 
