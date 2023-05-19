@@ -15,4 +15,4 @@
 - You can save the canvas file with any name but `.json` or `.ini` are preferred as the extension.
 - The export file only contains the **node arguments, node positions, socket numbers and the line numbers** _(on the basis of socket numbers)_.
 - `lambda functions` cannot be saved or loaded properly, so avoid using it in the commands of node if you want to save them.
-- The flow is always from `output-->input(s)`, recursive connections will be connected.
+- The flow is always from `output_socket-->input_socket(s)`, recursive connections will be connected.
