@@ -9,7 +9,7 @@ _This is a modified class of this [CTkScrollableDropdown](https://github.com/Aka
 ### Features
 - Spawns when `double right clicked` on the canvas
 - Spawns when `<space-bar>` is pressed
-- Has a **node search** feature
+- Has a **node search** feature (autocomplete)
 
 ### Usage
 ```python
