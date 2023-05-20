@@ -1,6 +1,6 @@
 # Node Menu
 
-This is a **built-in menu widget** that can be used to store the node names and spawn them to canvas when selected.
+This is a **built-in node search menu widget** that can be used to store the node names and spawn them to canvas when selected.
 
 ![node_menu](https://github.com/Akascape/TkNodeSystem/assets/89206401/0ba5ba42-4787-4b94-8b40-682084df2e80)
 
