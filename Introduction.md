@@ -34,4 +34,8 @@ from tknodesystem import NodeCanvas, NodeValue, NodeOperation, NodeCompile, Node
 ### Important Note
 This node system is not like the **Blender** node system (where the nodes have various widgets like sliders and options), but it is similar to the node system of **Davinci Resolve (fusion), Natron or Nuke**. So, basically you have to place controls on a separate frame in your application. An advanced example is also provided [here](https://github.com/Akascape/TkNodeSystem/blob/main/examples/advanced_example.py).
 
-_We cannot place any widget inside the nodes which limits that functionality, this is because other tk widgets are always drawn on top of canvas objects. The issue was also asked on [StackOverflow](https://stackoverflow.com/questions/76216894/how-to-put-a-tkinter-canvas-item-in-top-of-other-tkinter-widgets), but there is no valid solution to it._
+<sub>
+
+_If we place any tk widgets in the canvas then they are always drawn on top of other canvas objects and the UI looks displaced. The issue was also asked on [StackOverflow](https://stackoverflow.com/questions/76216894/how-to-put-a-tkinter-canvas-item-in-top-of-other-tkinter-widgets), but there is no valid solution to it._
+
+</sub>
