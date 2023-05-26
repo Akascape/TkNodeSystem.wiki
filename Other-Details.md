@@ -13,7 +13,7 @@
 - Using `grid_image=None` removes the grid and makes a plain background with bg color.
 - All the color values can be changed using `.configure` method.
 - Clicking the `<spacebar>` in the canvas spawns the node menu.
-- You can save the canvas file with any name but `.json` or `.ini` are preferred as the extension.
+- You can save the canvas file with any name but `.json` is preferred as the extension.
 - The export file only contains the **node arguments, node positions, socket numbers and the line numbers** _(on the basis of socket numbers)_.
 - For now, `lambda functions` cannot be saved or loaded properly, so avoid using it in the commands of node _(if you are planing to save them)_.
 - The flow is always from `output_socket-->input_socket(s)`, recursive connections are avoided.
