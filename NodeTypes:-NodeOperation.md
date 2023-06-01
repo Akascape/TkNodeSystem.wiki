@@ -55,7 +55,8 @@ node = NodeOperation(canvas, text="Function", inputs=2, command=func)
   ![hover text](https://github.com/Akascape/TkNodeSystem/assets/89206401/413a546f-e526-484d-add8-df079122a372)
 
   You can also add a small **hover tooltip** over the socket using this method.
-
+- **.get()**: get the output of the node/
+- **.get_inputs()**: get the values of attached inputs.
 - **.destroy()**: deletes the node from the canvas.
 - **.exists()**: check if node exist in the canvas.
 
