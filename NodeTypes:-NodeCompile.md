@@ -21,6 +21,7 @@ node = NodeCompile(canvas, text="Output", show_value=True)
 | text | change the text of the node |
 | text_color | change the text color |
 | font | change the font of text |
+| justify | change the text anchor |
 | highlightcolor | hover color of the node |
 | border_width | adds an additional border to the nodes |
 | border_color | border color of the node if border_width>0 |
