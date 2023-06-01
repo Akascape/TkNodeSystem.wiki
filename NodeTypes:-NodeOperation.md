@@ -28,6 +28,7 @@ node = NodeOperation(canvas, text="Function", inputs=2, command=func)
 | text | change the text of the node |
 | text_color | change the text color |
 | font | change the font of text |
+| justify | change the text anchor |
 | highlightcolor | hover color of the node |
 | border_width | adds an additional border to the nodes |
 | border_color | border color of the node if border_width>0 |
@@ -49,6 +50,12 @@ node = NodeOperation(canvas, text="Function", inputs=2, command=func)
 - **.configure(args...)**: change some attributes of the node.
 
   configure socket color individually like this: `node.configure(socket_color_1="red")`
+- **.config_socket(index, hover_text, hover_text_color, hover_bg, socket_color, ...**: configure individual sockets
+
+  ![hover text](https://github.com/Akascape/TkNodeSystem/assets/89206401/413a546f-e526-484d-add8-df079122a372)
+
+  You can also add a small **hover tooltip** over the socket using this method.
+
 - **.destroy()**: deletes the node from the canvas.
 - **.exists()**: check if node exist in the canvas.
 
