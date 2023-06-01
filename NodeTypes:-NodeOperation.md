@@ -49,12 +49,15 @@ node = NodeOperation(canvas, text="Function", inputs=2, command=func)
 ### Methods 
 - **.configure(args...)**: change some attributes of the node.
 
-  configure socket color individually like this: `node.configure(socket_color_1="red")`
-- **.config_socket(index, hover_text, hover_text_color, hover_bg, socket_color, ...**: configure individual sockets
+  socket colors can individually be changed like this: `node.configure(socket_color_1="red")`
+- **.config_socket(index, args...)**: configure individual sockets
 
   ![hover text](https://github.com/Akascape/TkNodeSystem/assets/89206401/413a546f-e526-484d-add8-df079122a372)
 
-  You can also add a small **hover tooltip** over the socket using this method.
+  You can also add a small **hover tooltip** over the socket using this method. 
+
+  Eg: `node.config_socket(1, hover_text="socket info", hover_text_color="black", hover_bg="white", socket_color="blue")`
+
 - **.get()**: get the output of the node/
 - **.get_inputs()**: get the values of attached inputs.
 - **.destroy()**: deletes the node from the canvas.
