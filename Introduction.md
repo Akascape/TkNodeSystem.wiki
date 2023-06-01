@@ -2,18 +2,17 @@
 
 **TkNodeSystem** is a nodal-interface, basically a [DAG](https://en.wikipedia.org/wiki/Directed_acyclic_graph) where each node performs an operation on it's input connections, and outputs something (which you can connect to another node).
 
-It can be used to implement flow-based operations in your application. It can be used with **tkinter or customtkinter** easily as it is created with tkinter canvas.
+It can be used to create flow-based operations in your application. It can be easily implemented with **tkinter or customtkinter** as it is created with tkinter canvas.
 
 Note that the node components are not separate widgets like customtkinter. The whole canvas is one parent widget and other components are drawn inside that canvas.
 
-Internal components of TkNodeSystem are: 
+Drawn components of TkNodeSystem are:
 - **node canvas:** containing the grid image and other bindings
 - **node frame:** containing round rectangle and text
-- **node sockets:** containing circle which acts as connector, attached to the node frame
+- **node sockets:** containing circle which acts as a connector, attached to the node frame
 - **node wires:** the lines are created when output is connected to some input
-- **node menu:** a separate widget for searching and spawning new nodes
 
-Final components of TkNodeSystem:
+Usable components of TkNodeSystem:
 - **NodeCanvas**
 - **NodeValue**
 - **NodeOperation**
