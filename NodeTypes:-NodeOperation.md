@@ -49,7 +49,6 @@ node = NodeOperation(canvas, text="Function", inputs=2, command=func)
 ### Methods 
 - **.configure(args...)**: change some attributes of the node.
 
-  socket colors can individually be changed like this: `node.configure(socket_color_1="red")`
 - **.config_socket(index, args...)**: configure individual sockets
 
   ![hover text](https://github.com/Akascape/TkNodeSystem/assets/89206401/413a546f-e526-484d-add8-df079122a372)
