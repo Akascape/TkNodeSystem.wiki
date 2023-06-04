@@ -42,6 +42,7 @@ node = NodeOperation(canvas, text="Function", inputs=2, command=func)
 | multiside | enable/disable multisided sockets |
 | x | specify the x spawn location |
 | y | specify the y spawn location |
+| fixed | removes the delete key binding, makes the node non-removable |
 | **command** | add the main command when the node is connected |
 | none_inputs | calls the command even if none values are passed _(default: False)_|
 | click_command | add a command when the node is clicked |
