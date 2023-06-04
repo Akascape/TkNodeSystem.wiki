@@ -31,6 +31,7 @@ node = NodeValue(canvas, value=1, text="Value 1")
 | side | change the side of the socket (left or right) |
 | x | specify the x spawn location |
 | y | specify the y spawn location |
+| fixed | removes the delete key binding, makes the node non-removable |
 | click_command | add a command when the node is clicked |
 
 ### Methods 
