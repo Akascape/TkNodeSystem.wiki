@@ -34,6 +34,7 @@ node = NodeCompile(canvas, text="Output", show_value=True)
 | side | change the side of the socket (left or right) |
 | x | specify the x spawn location |
 | y | specify the y spawn location |
+| fixed | removes the delete key binding, makes the node non-removable |
 | **command** | add the final command when the node is connected |
 | click_command | add a command when the node is clicked |
 
