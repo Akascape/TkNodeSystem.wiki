@@ -1,5 +1,5 @@
 # NodeCanvas
-This is the parent widget where all nodes will be drawn. The wires/lines are placed under this class.
+This is the parent widget where all nodes will be drawn. 
 
 ### Features
 - We can add our own grid images in the canvas. (Make sure the image size is big enough)
