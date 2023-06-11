@@ -2,7 +2,7 @@
 This is the parent widget where all nodes will be drawn. 
 
 ### Features
-- We can add our own grid images in the canvas. (Make sure the image size is big enough)
+- We can add our own grid image in the canvas. (Make sure the image size is big enough)
 
   Default grids are: `["lines", "dots", None]`
 - It has drag and zoom ability, every canvas object is moved except the grid image.
