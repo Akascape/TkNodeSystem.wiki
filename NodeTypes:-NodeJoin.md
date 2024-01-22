@@ -1,5 +1,5 @@
 # Join Node
-Join multiple value/operation node to one, outputs a list of all combined values.
+Join multiple value/operation nodes to one, outputs a list of all combined values.
 
 ## Usage
 ```python
