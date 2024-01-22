@@ -1,7 +1,7 @@
 # Join Node
 Join multiple value/operation nodes to one, outputs a list of all combined values.
 
-## Usage
+### Usage
 ```python
 node = NodeJoin(canvas, output=True)
 ```
