@@ -2,7 +2,7 @@
 
 Node Operation is a node which processes inputs through a command/function and return a new output. It has:
 
-- Multiple inputs (upto 5)
+- Multiple inputs (upto 5, one-to-one only)
 - Multisided sockets
 
 ![node_styles](https://github.com/Akascape/TkNodeSystem/assets/89206401/a14b2818-1e2f-4c71-b1d0-9dd64a4bb840)
