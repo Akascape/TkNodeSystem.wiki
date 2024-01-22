@@ -1,6 +1,9 @@
 # Join Node
 Join multiple value/operation nodes to one, outputs a list of all combined values.
 
+- can be used as compile node
+- multiple-to-one connections
+
 ### Usage
 ```python
 node = NodeJoin(canvas, output=True)
