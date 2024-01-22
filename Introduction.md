@@ -29,7 +29,7 @@ from tknodesystem import *
 ```
 or 
 ```python
-from tknodesystem import NodeCanvas, NodeValue, NodeOperation, NodeCompile, NodeMenu
+from tknodesystem import NodeCanvas, NodeValue, NodeOperation, NodeCompile, NodeJoin, NodeMenu
 ```
 ### Important Note
 This node system is not like the **Blender** node system where the nodes have various widgets like sliders and options ([see the reason](https://stackoverflow.com/questions/76216894)), but it is similar to the node system of **Davinci Resolve (fusion), Natron or Nuke**. So, if you are planning to add controls then place them in some separate frame. An advanced example is also provided [here](https://github.com/Akascape/TkNodeSystem/blob/main/examples/advanced_example.py).
