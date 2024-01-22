@@ -31,9 +31,7 @@ node = NodeCompile(canvas, text="Output", show_value=True)
 | socket_hover | enable/disable the socket hover |
 | socket_radius | change the size of the sockets |
 | corner_radius | change the roundness of the node frame |
-| output | do further connection with the output |
 | multiple | connect multiple nodes to one input, returns a list |
-| output_socket_color | change the color of the output socket (if output is used) |
 | side | change the side of the socket (left or right) |
 | x | specify the x spawn location |
 | y | specify the y spawn location |
