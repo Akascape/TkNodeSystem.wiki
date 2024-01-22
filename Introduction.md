@@ -17,6 +17,7 @@ Usable components of TkNodeSystem:
 - **NodeValue**
 - **NodeOperation**
 - **NodeCompile**
+- **NodeJoin**
 - **NodeMenu**
 
 **The flow is always from `output_socket-->input_socket(s)`**
