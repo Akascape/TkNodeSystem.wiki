@@ -12,7 +12,6 @@
 - Multiple colors for sockets (in NodeOperation) can be defined using `socket_color=[color_1, color_2, color_3, ...]`
 - Using `grid_image=None` removes the grid and makes a plain background with bg color.
 - All the color values can be changed using `.configure` method.
-- Socket colors can also be changed like this: `node.configure(socket_color_1="red")`
 - if your socket inputs take different datatypes, then add some hover info text using `.config_socket(socket_num, hover_text)`.
 - Clicking the `<spacebar>` in the canvas spawns the node menu.
 - You can save the canvas file with any name but `.json` is preferred as the extension.
