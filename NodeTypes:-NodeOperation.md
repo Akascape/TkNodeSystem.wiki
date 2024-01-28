@@ -37,7 +37,8 @@ node = NodeOperation(canvas, text="Function", inputs=2, command=func)
 | socket_color | change the color of the **input sockets**, _type: string or list of colors_ |
 | output_socket_color | change the color of the output socket |
 | socket_hover_color | change the hover color of the sockets |
-| multiple | connect multiple nodes to one input, returns a list |
+| multiple_connection | connect multiple nodes to one input, returns a list |
+| pass_node_id | pass node id in the command (bool) |
 | socket_hover | enable/disable the socket hover |
 | socket_radius | change the size of the sockets |
 | corner_radius | change the roundness of the node frame |
